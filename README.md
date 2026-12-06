@@ -190,7 +190,7 @@ Only upload the dataset if you have permission to share it. Do not upload privat
 
 ## Author
 
-**Student Name:** [Your Name]
+**Student Name:**deepak
 **Course:** BCA
-**College:** [Your College Name]
-**Project Guide:** [Guide Name]
+**College:** dr.b.b.hegde first grade collage, kundapura
+**Project Guide:** Anu V.K MSDC
